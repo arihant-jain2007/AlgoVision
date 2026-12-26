@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoVision | DSA Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">Algo<span>Vision</span></h2>
+
+            <p class="menu-heading">MAIN MENU</p>
+
+            <nav>
+                <a href="#" class="nav-link active" data-page="dashboard">⌂ Dashboard</a>
+                <a href="#" class="nav-link" data-page="algorithm">⚙ Algorithm Visualizer</a>
+                <a href="#" class="nav-link" data-page="analyzer">⌘ Code Analyzer</a>
+                <a href="#" class="nav-link" data-page="memory">▦ Memory Visualizer</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Learn DSA visually.</p>
+                <small>Understand • Analyze • Optimize</small>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="welcome">WELCOME TO ALGOVISION</p>
+                    <h1>DSA Learning Dashboard</h1>
+                </div>
+                <div class="profile">AV</div>
+            </header>
+
+            <!-- Dashboard Page -->
+            <section id="dashboard" class="page active-page">
+
+                <div class="hero">
+                    <div>
+                        <p class="hero-tag">YOUR INTERACTIVE DSA COMPANION</p>
+                        <h2>Master Data Structures<br> & Algorithms Visually.</h2>
+                        <p class="hero-description">
+                            Visualize algorithms, analyze your code and
+                            understand how data structures work in memory.
+                        </p>
+                        <button class="primary-btn" data-go="algorithm">
+                            Explore Algorithms →
+                        </button>
+                    </div>
+                    <div class="hero-symbol"> { } </div>
+                </div>
+
+                <div class="section-heading">
+                    <h2>Explore Our Modules</h2>
+                    <p>Choose how you want to learn today.</p>
+                </div>
+
+                <div class="module-grid">
+
+                    <div class="module-card algorithm-card">
+                        <div class="module-icon">⚙</div>
+                        <h3>Algorithm Visualizer</h3>
+                        <p>
+                            Watch algorithms execute step by step with
+                            interactive animations and custom inputs.
+                        </p>
+                        <button class="module-btn" data-go="algorithm">
+                            Open Visualizer →
+                        </button>
+                    </div>
+
+                    <div class="module-card analyzer-card">
+                        <div class="module-icon">⌘</div>
+                        <h3>Code Analyzer</h3>
+                        <p>
+                            Paste your code to understand time complexity,
+                            space complexity and optimization opportunities.
+                        </p>
+                        <button class="module-btn" data-go="analyzer">
+                            Analyze Code →
+                        </button>
+                    </div>
+
+                    <div class="module-card memory-card">
+                        <div class="module-icon">▦</div>
+                        <h3>Memory Visualizer</h3>
+                        <p>
+                            Explore how arrays, linked lists, stacks and
+                            queues are represented and manipulated in memory.
+                        </p>
+                        <button class="module-btn" data-go="memory">
+                            Explore Memory →
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="bottom-note">
+                    <h3>Why AlgoVision?</h3>
+                    <p>
+                        Don't just learn algorithms. See how they work,
+                        understand their complexity and explore their
+                        internal memory operations.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- Other Pages: We will build these next -->
+            <section id="algorithm" class="page">
+                <h2>Algorithm Visualizer</h2>
+                <p>We'll build sorting and searching animations here.</p>
+            </section>
+
+            <section id="analyzer" class="page">
+                <h2>Code Analyzer</h2>
+                <p>We'll build the code analysis tool here.</p>
+            </section>
+
+            <section id="memory" class="page">
+                <h2>Memory Visualizer</h2>
+                <p>We'll build interactive data structure memory views here.</p>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
